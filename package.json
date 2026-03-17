@@ -1,0 +1,9 @@
+{
+    "name": "sibilent test",
+    "version": "1.0",
+    "description": "Assessment, sibilent task ordering",
+    "author": "Paul Halvorsen",
+    "dependencies": {
+        "sibilant": ""
+    }
+}
